@@ -1,0 +1,549 @@
+{
+ "slug": "under-load",
+ "artist": "Artist TBC",
+ "album": "UNDER LOAD",
+ "subtitle": "A/B takes",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 1452.3,
+ "track_count": 10,
+ "explicit": false,
+ "status": "COMPLETE (machine-picked from A/B takes; audio unauditioned by a human)",
+ "description": "Ten tracks, each with two takes (A and B), from Rook's UNDER LOAD Suno project (private playlist created 23 November 2026, sampled). All twenty clips are tagged Remix on Suno. AI-assisted music; music and vocals generated with Suno.",
+ "released": null,
+ "selection_summary": "Rook liked two takes: 07 Siege B and 08 Carry It Like It's Light A. A liked take is preferred unless it clips or ends cut off on a bed. The liked take of 07 ends on a bed and is cut off, so it was not preferred and take A was picked for its cleaner ending. The liked take of 08 does not clip and does not end cut off on a bed, so it was preferred. The other eight tracks were picked by measurement: no clipping first, then the cleaner ending, then the quieter non-digital ending. The other take is offered as an alternate on each track. The song pages do not show A or B; the labels come from private playlist c842f9dc order (first occurrence of each title is A), which matches the export queue and the zip names, and were checked against each clip's duration (see the production log). The notes below are what the measurements found; a flag is a reason for a human to listen, not a verdict.",
+ "links": {},
+ "credits": {
+  "band": "Artist: not recorded anywhere locally (the ledger lists it as unknown), so it is shown as TBC.",
+  "producer_writer": "Producer / writer: TBC. No producer or writer credit is recorded in any local file, so none is claimed here.",
+  "voice_and_music": "Generated with Suno (Studio multitrack mixdowns of the original clips). No human vocalist or live band.",
+  "artwork": "No artwork for this album exists locally. The cover is a labelled placeholder drawn for the archive (the title UNDER LOAD in bone-coloured serif type on a graphite field above a heavy iron bar); it is not official artwork.",
+  "lyrics": "Lyrics are held locally from the UNDER LOAD project files (title and lyric sheets dated 23 November 2026). They are shown unchanged in the player. The writer is not named in those files."
+ },
+ "audio_note": "MP3 320 kbps 48 kHz, mastered here from Suno Studio Multitrack mixdowns (WAV 48 kHz 32-bit float, kept untouched) to about -11.5 LUFS with a look-ahead peak limiter; true peak at or below -1.0 dBTP on the MP3s.",
+ "alternates": "Each track offers its other take (A or B) as an alternate.",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "Before the Day Asks",
+   "src": "audio/01-before-the-day-asks.mp3",
+   "download": "audio/01-before-the-day-asks.mp3",
+   "duration": 103.8,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/01.txt",
+   "suno_id": "ae9a1cb3-eb3c-4b65-8f62-065f48681734",
+   "suno_url": "https://suno.com/song/ae9a1cb3-eb3c-4b65-8f62-065f48681734",
+   "selection": "Machine pick: take B, because both endings are of the same kind, and this one is quieter (last 250 ms at -71 dB versus -59 dB). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -71 dB)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/01-before-the-day-asks-take-a.mp3",
+     "duration": 107.23,
+     "suno_id": "65ce8079-0061-46ab-a6c7-3320679b7645",
+     "suno_url": "https://suno.com/song/65ce8079-0061-46ab-a6c7-3320679b7645",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -59 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.4
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 329970,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.4,
+    "lra": 4.6,
+    "source_lufs": -15.1,
+    "source_true_peak_dbtp": -2.4,
+    "gain_db": 3.9,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -70.80000305175781,
+    "last_20ms_rms_db": -65.30000305175781,
+    "body_db": -19.700000762939453,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 2,
+   "title": "Cold Water",
+   "src": "audio/02-cold-water.mp3",
+   "download": "audio/02-cold-water.mp3",
+   "duration": 167.23,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/02.txt",
+   "suno_id": "0954ad87-23f2-4f27-8281-0f1b099ec8c7",
+   "suno_url": "https://suno.com/song/0954ad87-23f2-4f27-8281-0f1b099ec8c7",
+   "selection": "Machine pick: take A, because the two takes tie on clipping and ending (last 250 ms at -42 and -43 dB), so the default, take A, was kept. Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -25 dB RMS against a median of -17 dB, which points to a long fade-out or quiet outro."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/02-cold-water-take-b.mp3",
+     "duration": 161.81,
+     "suno_id": "a1453b03-b747-47b5-b38a-1a06038c226c",
+     "suno_url": "https://suno.com/song/a1453b03-b747-47b5-b38a-1a06038c226c",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -43 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 326188,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 8.1,
+    "source_lufs": -15.3,
+    "source_true_peak_dbtp": -1.9,
+    "gain_db": 3.8,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -42.400001525878906,
+    "last_20ms_rms_db": -41.79999923706055,
+    "body_db": -25.200000762939453,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 3,
+   "title": "Armour",
+   "src": "audio/03-armour.mp3",
+   "download": "audio/03-armour.mp3",
+   "duration": 166.51,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/03.txt",
+   "suno_id": "84434a06-ae18-44d8-a41b-d7f8ea1788e0",
+   "suno_url": "https://suno.com/song/84434a06-ae18-44d8-a41b-d7f8ea1788e0",
+   "selection": "Machine pick: take B, because its ending is cleaner: it ends quietly (last 250 ms at about -49 dB, not cut off), while the other ends on a bed at about -20 dB and is cut off. Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/03-armour-take-a.mp3",
+     "duration": 148.51,
+     "suno_id": "c0784e4c-1e72-43e9-8d5f-13626b28445e",
+     "suno_url": "https://suno.com/song/c0784e4c-1e72-43e9-8d5f-13626b28445e",
+     "description": "the other take of the same song; ends on a bed at about -20 dB and is cut off",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 326214,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.5,
+    "true_peak_dbtp": -1.3,
+    "lra": 5.7,
+    "source_lufs": -14.1,
+    "source_true_peak_dbtp": -2.7,
+    "gain_db": 2.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -48.900001525878906,
+    "last_20ms_rms_db": -44.79999923706055,
+    "body_db": -14.100000381469727,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 4,
+   "title": "Nobody Is Coming",
+   "src": "audio/04-nobody-is-coming.mp3",
+   "download": "audio/04-nobody-is-coming.mp3",
+   "duration": 141.74,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/04.txt",
+   "suno_id": "51429297-adce-477a-8d10-9c0581f01276",
+   "suno_url": "https://suno.com/song/51429297-adce-477a-8d10-9c0581f01276",
+   "selection": "Machine pick: take A, because both endings are of the same kind, and this one is quieter (last 250 ms at -97 dB versus -75 dB). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -97 dB).",
+    "Short dips below -55 dB around 140, 141 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/04-nobody-is-coming-take-b.mp3",
+     "duration": 133.2,
+     "suno_id": "29ee21e5-6e22-4785-bf27-6b001c0317a5",
+     "suno_url": "https://suno.com/song/29ee21e5-6e22-4785-bf27-6b001c0317a5",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -75 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.2
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 327301,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.1,
+    "lra": 6.9,
+    "source_lufs": -15.5,
+    "source_true_peak_dbtp": -2.6,
+    "gain_db": 4.7,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -97.4000015258789,
+    "last_20ms_rms_db": -109.9000015258789,
+    "body_db": -24.100000381469727,
+    "internal_silences_s": [
+     140.1,
+     140.2,
+     140.3,
+     140.4,
+     140.5,
+     140.6
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "title": "March",
+   "src": "audio/05-march.mp3",
+   "download": "audio/05-march.mp3",
+   "duration": 127.34,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/05.txt",
+   "suno_id": "3c3e332b-d49d-4477-95bd-eb03a51994a0",
+   "suno_url": "https://suno.com/song/3c3e332b-d49d-4477-95bd-eb03a51994a0",
+   "selection": "Machine pick: take B, because both endings are of the same kind, and this one is quieter (last 250 ms at -44 dB versus -35 dB). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/05-march-take-a.mp3",
+     "duration": 115.58,
+     "suno_id": "2e4790eb-8bde-4c14-8330-1e2cb8f8619f",
+     "suno_url": "https://suno.com/song/2e4790eb-8bde-4c14-8330-1e2cb8f8619f",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -35 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.0
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 328126,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 5.3,
+    "source_lufs": -15.4,
+    "source_true_peak_dbtp": -2.3,
+    "gain_db": 3.9,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -43.70000076293945,
+    "last_20ms_rms_db": -41.79999923706055,
+    "body_db": -18.0,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 6,
+   "title": "The Door",
+   "src": "audio/06-the-door.mp3",
+   "download": "audio/06-the-door.mp3",
+   "duration": 186.82,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/06.txt",
+   "suno_id": "a72aa6f9-6ce3-4c18-ada8-b8dc8bf29975",
+   "suno_url": "https://suno.com/song/a72aa6f9-6ce3-4c18-ada8-b8dc8bf29975",
+   "selection": "Machine pick: take B, because both endings are of the same kind, and this one is quieter (last 250 ms at -47 dB versus -41 dB). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 17 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/06-the-door-take-a.mp3",
+     "duration": 187.15,
+     "suno_id": "8f82e888-d649-4715-9b24-19c2c91f1d7c",
+     "suno_url": "https://suno.com/song/8f82e888-d649-4715-9b24-19c2c91f1d7c",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -41 dB, not cut off)",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.0
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 325539,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.5,
+    "true_peak_dbtp": -1.0,
+    "lra": 6.5,
+    "source_lufs": -14.9,
+    "source_true_peak_dbtp": -0.5,
+    "gain_db": 3.7,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -46.599998474121094,
+    "last_20ms_rms_db": -45.29999923706055,
+    "body_db": -13.0,
+    "internal_silences_s": [
+     16.9,
+     17.0
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "title": "Siege",
+   "src": "audio/07-siege.mp3",
+   "download": "audio/07-siege.mp3",
+   "duration": 183.17,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/07.txt",
+   "suno_id": "49810144-71f6-4538-a47c-081105dc271b",
+   "suno_url": "https://suno.com/song/49810144-71f6-4538-a47c-081105dc271b",
+   "selection": "Machine pick: take A, because the liked take (B) ends on a bed at about -26 dB and is cut off, so it was not preferred. Take A was then picked because its ending is cleaner: it ends quietly (last 250 ms at about -49 dB, not cut off), while the other ends on a bed at about -26 dB and is cut off. Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/07-siege-take-b.mp3",
+     "duration": 176.59,
+     "suno_id": "7451410d-c47c-476f-bd0e-6990faed5915",
+     "suno_url": "https://suno.com/song/7451410d-c47c-476f-bd0e-6990faed5915",
+     "description": "the other take of the same song; ends on a bed at about -26 dB and is cut off",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 325649,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 5.4,
+    "source_lufs": -14.9,
+    "source_true_peak_dbtp": -0.4,
+    "gain_db": 3.7,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -48.79999923706055,
+    "last_20ms_rms_db": -44.099998474121094,
+    "body_db": -15.100000381469727,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 8,
+   "title": "Carry It Like It's Light",
+   "src": "audio/08-carry-it-like-it-s-light.mp3",
+   "download": "audio/08-carry-it-like-it-s-light.mp3",
+   "duration": 164.42,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/08.txt",
+   "suno_id": "caebe74f-681c-4b8a-b171-264c806b8a12",
+   "suno_url": "https://suno.com/song/caebe74f-681c-4b8a-b171-264c806b8a12",
+   "selection": "Machine pick: take A, because it is the liked take (Rook's like in Suno). It does not clip and does not end cut off on a bed, so it was preferred. Take B is the alternate.",
+   "selection_rule": "liked take",
+   "winner_take": "A",
+   "liked": true,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -131 dB).",
+    "Short dips below -55 dB around 139 s (may be deliberate).",
+    "Wide loudness range in the source (LRA 10.5 LU)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/08-carry-it-like-it-s-light-take-b.mp3",
+     "duration": 174.82,
+     "suno_id": "f282988c-26b1-4521-8bd9-06a4aa54b685",
+     "suno_url": "https://suno.com/song/f282988c-26b1-4521-8bd9-06a4aa54b685",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -57 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 326294,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 9.9,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -1.2,
+    "gain_db": 4.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -131.1999969482422,
+    "last_20ms_rms_db": -121.0999984741211,
+    "body_db": -24.0,
+    "internal_silences_s": [
+     138.7
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "title": "Nothing to Announce",
+   "src": "audio/09-nothing-to-announce.mp3",
+   "download": "audio/09-nothing-to-announce.mp3",
+   "duration": 69.14,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/09.txt",
+   "suno_id": "63bf143b-f8d4-4a5b-908a-7059713f1be5",
+   "suno_url": "https://suno.com/song/63bf143b-f8d4-4a5b-908a-7059713f1be5",
+   "selection": "Machine pick: take B, because both endings are of the same kind, and this one is quieter (last 250 ms at -86 dB versus -83 dB). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -86 dB)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/09-nothing-to-announce-take-a.mp3",
+     "duration": 55.42,
+     "suno_id": "3fdb5f51-a76c-4562-9a0a-b14addf96023",
+     "suno_url": "https://suno.com/song/3fdb5f51-a76c-4562-9a0a-b14addf96023",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -83 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 334967,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 5.4,
+    "source_lufs": -15.5,
+    "source_true_peak_dbtp": -2.3,
+    "gain_db": 4.5,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -86.4000015258789,
+    "last_20ms_rms_db": -76.19999694824219,
+    "body_db": -22.299999237060547,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 10,
+   "title": "Walk In",
+   "src": "audio/10-walk-in.mp3",
+   "download": "audio/10-walk-in.mp3",
+   "duration": 142.18,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/10.txt",
+   "suno_id": "4444c346-ad25-4dc2-a698-b98d451e3cef",
+   "suno_url": "https://suno.com/song/4444c346-ad25-4dc2-a698-b98d451e3cef",
+   "selection": "Machine pick: take A, because both endings are of the same kind, and this one is quieter (last 250 ms at -56 dB versus -46 dB). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 126 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/10-walk-in-take-b.mp3",
+     "duration": 166.44,
+     "suno_id": "02dd37b5-8828-4822-ab90-ff226c964c44",
+     "suno_url": "https://suno.com/song/02dd37b5-8828-4822-ab90-ff226c964c44",
+     "description": "the other take of the same song; ends quietly (last 250 ms at about -46 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 327278,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 5.0,
+    "source_lufs": -15.7,
+    "source_true_peak_dbtp": -2.4,
+    "gain_db": 4.2,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -56.29999923706055,
+    "last_20ms_rms_db": -56.400001525878906,
+    "body_db": -16.299999237060547,
+    "internal_silences_s": [
+     125.5,
+     125.6
+    ]
+   }
+  }
+ ]
+}

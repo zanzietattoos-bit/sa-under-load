@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>UNDER LOAD — Signal Archive</title>
+<link rel="stylesheet" href="shared/archive.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<nav class="sa-nav"><a href="https://zanzietattoos-bit.github.io/signal-archive/">&larr; Signal Archive</a><strong>UNDER LOAD</strong></nav>
+<header class="hero">
+ <div class="ht">
+  <p class="prompt">10 tracks &middot; two takes each</p>
+  <h1>UNDER<span>LOAD</span></h1>
+  <p class="lede">Ten tracks, from Before the Day Asks to Walk In. Each has two takes. A liked take is preferred unless it clips or ends cut off on a bed; otherwise the better-measured take is the main one, and the other is kept as an alternate.</p>
+  <ul class="chips"><li>10 tracks</li><li id="rt"></li><li>A/B takes</li><li class="warn">Machine-checked only</li></ul>
+ </div>
+ <img class="art" src="artwork/cover.jpg" alt="Placeholder cover: the title UNDER LOAD in bone-coloured serif type on a graphite field above a heavy iron bar, with the label 10 tracks, A/B takes, placeholder art" width="1400" height="1400">
+</header>
+<div class="wrap">
+ <main>
+  <section class="proc" aria-labelledby="ph">
+   <div class="phd"><h2 id="ph">The load</h2><span class="stat" id="stat">waiting</span></div>
+   <div class="now"><span class="nn" id="nn">--</span><div><div class="nt" id="nt">nothing chosen</div><div class="nx" id="nx"></div></div></div>
+   <div id="player"></div>
+  </section>
+ </main>
+ <aside class="side">
+  <section class="card"><h3>Details</h3>
+   <dl><dt>Album</dt><dd>UNDER LOAD</dd><dt>Artist</dt><dd>Artist TBC</dd><dt>Tracks</dt><dd id="f1"></dd><dt>Takes</dt><dd>2 per track (A/B)</dd><dt>Runtime</dt><dd id="f2"></dd><dt>Playlist made</dt><dd>23 Nov 2026 (sampled)</dd><dt>A/B labels</dt><dd>The song pages do not show A or B. Labels come from private playlist c842f9dc order (first occurrence of each title is A), which matches the export queue and the zip names. Track 6 A and B are within a second of each other, so that pair is confirmed by clip id and playlist position.</dd><dt>Liked</dt><dd>Rook liked 07 Siege B and 08 Carry It Like It's Light A. A liked take is preferred unless it clips or ends cut off on a bed.</dd><dt>Tag</dt><dd>All 20 clips are tagged Remix on Suno.</dd><dt>Credit</dt><dd>TBC</dd><dt>Format</dt><dd>MP3 320 kbps</dd></dl></section>
+  <section class="card"><h3>Lyrics</h3><p class="sm">Lyrics are held locally from the UNDER LOAD project files (titles and lyric sheets dated 23 November 2026). They are shown unchanged in the player. The writer is not named in those files.</p></section>
+ </aside>
+</div>
+<section class="band"><div class="in"><h2>Take picks and notes from the measurements</h2><p id="selintro"></p><ul id="sel" class="sel"></ul><p class="tiny">Nobody has listened to these edits. Every note on this page comes from measuring the audio, not from hearing it.</p></div></section>
+<section class="band dk"><div class="in"><h2>Credits</h2><div id="credits"></div></div></section>
+<script src="manifest.js"></script>
+<script src="shared/signal-player.js"></script>
+<script>
+(function(){
+ var M=window.ALBUM_MANIFEST, root=document.getElementById('player'), N=M.tracks.length, $=function(i){return document.getElementById(i)}, P=function(n){return('0'+n).slice(-2)};
+ SignalPlayer.mount(root,M);
+ $('rt').textContent=SignalPlayer.fmt(M.total_duration); $('f1').textContent=N; $('f2').textContent=SignalPlayer.fmt(M.total_duration); $('selintro').textContent=M.selection_summary;
+ var sl=$('sel'); M.tracks.forEach(function(t){var li=document.createElement('li');var b=document.createElement('b');b.textContent=P(t.n)+' '+t.title;li.appendChild(b);
+  li.appendChild(document.createTextNode(' \u2014 '+t.selection+(t.flags&&t.flags.length?' Flag: '+t.flags.join(' '):' No flags on the chosen take.')));if(t.flags&&t.flags.length)li.className='fl';sl.appendChild(li);});
+ var c=M.credits, ch=$('credits');
+ [c.band,c.producer_writer,c.voice_and_music,c.artwork,c.lyrics,'Audio: '+M.audio_note].forEach(function(r,i){var p=document.createElement('p');p.textContent=r;if(i>=3)p.className='tiny';ch.appendChild(p);});
+ root.addEventListener('sp:track',function(e){var t=e.detail.track, nx=M.tracks[e.detail.index+1];
+  $('nn').textContent=P(t.n); $('nt').textContent=t.title; $('nx').textContent=nx?'next: '+P(nx.n)+' '+nx.title:'end of the load'; $('stat').textContent='playing';});
+})();
+</script>
+</body>
+</html>
